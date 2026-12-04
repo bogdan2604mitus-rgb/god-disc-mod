@@ -9,7 +9,7 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-      - run: chmod +x gradlew && ./gradlew build reobfJar
+      - run: chmod +x gradlew && ./gradlew build 
       - uses: actions/upload-artifact@v4
         with:
           name: throwing-discs-1.20.1
